@@ -1,0 +1,13 @@
+[client]
+# Hide the Streamlit toolbar (the "⋮" menu in the top-right corner).
+# This also disables the "Clear Cache" option in the menu.
+toolbarMode = "minimal"
+
+[server]
+# Disable the file watcher so Ctrl+C in terminal won't trigger
+# unwanted re-runs during development.
+fileWatcherType = "poll"
+
+[browser]
+# Prevent the browser from opening automatically on startup.
+gatherUsageStats = false
